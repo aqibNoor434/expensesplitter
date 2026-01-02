@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "604072701526",
+    "project_id": "smartsplitter-20e73",
+    "storage_bucket": "smartsplitter-20e73.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:604072701526:android:a81f1c7e0cbd1a1c1195f7",
+        "android_client_info": {
+          "package_name": "com.example.expensesplitter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCef0van0R4WWYxFzjJocZQxPsVk7N_hoI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
